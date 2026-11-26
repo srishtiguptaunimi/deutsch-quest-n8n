@@ -9,16 +9,6 @@ This pack contains **two sanitized n8n workflows**:
 
 The workflows are intended as **a documented, single-learner reference implementation**, not as a ready-to-run multi-user SaaS application.
 
-## What was removed before sharing
-
-- Original Telegram account/chat identifier (replaced everywhere with `REPLACE_WITH_YOUR_TELEGRAM_CHAT_ID`).
-- References to configured Telegram and Gemini credentials; **no API keys or bot tokens are included**.
-- Original n8n instance identifier, workflow IDs, version IDs, and error-workflow reference.
-- Project-specific n8n Data Table IDs and URLs. Table *names* are kept to show what to reconnect.
-- Pinned execution/test data.
-- Original webhook identifiers (replaced with new random IDs).
-- Workflow auto-activation (`active: false`) and MCP availability (`availableInMCP: false`).
-
 **The original source workflow exports were not modified.**
 
 ## Set up the workflows on your own n8n instance
