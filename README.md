@@ -14,6 +14,73 @@ The goal is simple: **turn everyday moments, like my morning commute, into oppor
 
 **Built with:** n8n · Telegram · Google Gemini · n8n Data Tables
 
+## 📱 Deutsch Quest in Action
+
+What does Deutsch Quest actually do?
+
+Here's a typical learning session, from receiving my daily exercises to getting personalized feedback and tracking my progress.
+
+### 1️⃣ Daily Practice — Learning That Fits My Routine
+
+Every morning, n8n automatically selects a grammar skill from my German A2.2 curriculum and generates five translation exercises.
+
+Two sentences focus on the selected grammar skill, while the remaining three provide mixed grammar practice.
+
+The exercises arrive directly in Telegram, making it easy to practise during my morning commute or whenever I have a few minutes.
+
+<img src="assets/screenshots/Daily_mission.png"
+     alt="Deutsch Quest daily German translation mission delivered through Telegram"
+     width="650">
+
+### 2️⃣ Personalized AI Feedback — Understanding My Mistakes
+
+After I submit my translations, Google Gemini evaluates the five sentences.
+
+Instead of simply marking answers right or wrong, Deutsch Quest:
+
+- ✅ Identifies grammatically correct answers.
+- ❌ Explains mistakes in simple English.
+- 📝 Provides corrected German sentences.
+- 💪 Highlights what I did well.
+- 🎯 Identifies grammar areas that need more practice.
+- ✨ Offers a short motivational message.
+
+Here's an example where I scored **3 out of 5**.
+
+<img src="assets/screenshots/Personalized%20feedback.png"
+     alt="Deutsch Quest personalized grammar feedback showing corrections and a score of 3 out of 5"
+     width="650">
+
+### 3️⃣ Learning Progress — Remembering What Matters
+
+This is where n8n makes the difference.
+
+My practice doesn't disappear after the conversation ends.
+
+n8n stores my learning history in Data Tables and tracks:
+
+- 📚 Grammar skills practised.
+- 🔄 Previous attempts and mistakes.
+- 📅 Dates for future grammar revision.
+- 🔥 Consecutive days of practice.
+- 🏆 Total practice days.
+
+After completing my daily exercises, I receive a progress summary showing how consistently I've been practising.
+
+<img src="assets/screenshots/Learning-streak.png"
+     alt="Deutsch Quest Telegram progress summary showing learning streak and total practice days"
+     width="450">
+
+### 🔄 The Learning Loop
+
+**Practise → Get Feedback → Remember Mistakes → Revise → Improve**
+
+The AI helps generate and evaluate exercises, while n8n manages scheduling, integrations, persistent learning records, adaptive revision, and notifications.
+
+**That's the real value of Deutsch Quest: turning occasional language practice into a consistent, personalized learning routine.**
+
+---
+
 ## 📂 What's in this repository?
 
 This repository contains **two sanitized n8n workflows**:
