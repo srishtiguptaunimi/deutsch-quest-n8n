@@ -1,13 +1,30 @@
-# Deutsch Quest — n8n Workflow Share Pack
+# 🇩🇪 Deutsch Quest
 
-A personal German A2.2 practice companion built with n8n, Telegram, a Google Gemini chat model, and n8n Data Tables.
+### Your personal AI-powered language-learning companion, built with n8n
 
-This pack contains **two sanitized n8n workflows**:
+Learning a language takes more than attending classes. It takes consistent practice, useful feedback, and revisiting what you've learned.
 
-- `DQ-01_Answer_Handler_SHARE.json` — Telegram message routing, homework evaluation, feedback, grammar progress, streak summary, `/help`, `/progress`, and `/skip`.
-- `DQ-04_Daily_Mission_Generator_SHARE.json` — scheduled exercise creation, five-question validation, mission storage, and Telegram delivery.
+I attend German classes twice a week, but I wanted a way to keep practising between lessons.
 
-The workflows are intended as **a documented, single-learner reference implementation**, not as a ready-to-run multi-user SaaS application.
+So I built **Deutsch Quest**.
+
+Every morning, Deutsch Quest sends me five personalized translation exercises through Telegram. It evaluates my answers, explains my mistakes, tracks my progress, and schedules grammar revision based on how I'm performing.
+
+The goal is simple: **turn everyday moments, like my morning commute, into opportunities for meaningful learning.**
+
+**Built with:** n8n · Telegram · Google Gemini · n8n Data Tables
+
+## 📂 What's in this repository?
+
+This repository contains **two sanitized n8n workflows**:
+
+- [`DQ-01_Answer_Handler.json`](workflows/DQ-01_Answer_Handler.json) — Handles Telegram messages, evaluates translations, provides personalized grammar feedback, updates learning progress, calculates practice streaks, and supports `/start`, `/help`, `/progress`, and `/skip`.
+
+- [`DQ-04_Daily_Mission_Generator.json`](workflows/DQ-04_Daily_Mission_Generator.json) — Automatically generates daily translation exercises, validates the five-sentence lesson, selects grammar skills for revision, saves missions, and delivers exercises through Telegram.
+
+Together, these workflows create an automated learning loop that combines **daily practice, AI-powered feedback, persistent learning records, and adaptive grammar revision**.
+
+The workflows are designed as a personal, single-learner implementation and can be adapted by other developers using their own n8n instance, Telegram bot, and AI credentials.
 
 **The original source workflow exports were not modified.**
 
