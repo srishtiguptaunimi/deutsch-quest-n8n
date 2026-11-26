@@ -80,7 +80,52 @@ The AI helps generate and evaluate exercises, while n8n manages scheduling, inte
 **That's the real value of Deutsch Quest: turning occasional language practice into a consistent, personalized learning routine.**
 
 ---
+## ⚙️ How Deutsch Quest Works — n8n Architecture
 
+Deutsch Quest is built around two main n8n workflows.
+
+### 🔹 DQ-04 — Daily Mission Generator
+
+This workflow automatically creates and delivers personalized exercises.
+
+| Step | n8n Component | What Happens |
+|---|---|---|
+| 1 | Schedule Trigger | Starts the workflow every morning at 08:00 |
+| 2 | Data Table + Code | Checks existing missions and selects a grammar skill |
+| 3 | Google Gemini | Generates five translation exercises |
+| 4 | Validation Code | Checks that the generated exercises have the expected format |
+| 5 | Data Table | Saves the new mission |
+| 6 | Telegram | Sends the exercises to the learner |
+
+### 🔹 DQ-01 — Answer Handler
+
+This workflow evaluates answers and updates learning progress.
+
+| Step | n8n Component | What Happens |
+|---|---|---|
+| 1 | Telegram Trigger | Receives the learner's translation |
+| 2 | IF + Data Table | Verifies the learner and retrieves the active mission |
+| 3 | Google Gemini | Evaluates the answers and explains mistakes |
+| 4 | Data Table | Saves the evaluation results |
+| 5 | Code + Data Table | Calculates the next grammar review date and updates progress |
+| 6 | Telegram | Sends personalized feedback and the learning streak |
+
+### 🧠 Persistent Learning Memory
+
+Deutsch Quest uses two n8n Data Tables:
+
+- **dq_missions:** Stores exercises, answers, feedback, and mission status.
+- **dq_skills:** Tracks grammar skills, attempts, correct-answer streaks, and review dates.
+
+This allows the automation to remember previous learning sessions and schedule future practice.
+
+### 🔄 The Complete Learning Cycle
+
+**Schedule → Generate Exercises → Telegram → Evaluate Answers → Save Progress → Schedule Revision**
+
+The AI handles language generation and evaluation.
+
+**n8n handles everything around it: scheduling, integrations, data persistence, conditional logic, and automation.**
 ## 📂 What's in this repository?
 
 This repository contains **two sanitized n8n workflows**:
